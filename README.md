@@ -164,6 +164,12 @@ TEZtgumuwyRn8brLSbks5HQSsnJKnZc6cr
 
 ## Credits & License
 
+Fork of [Aryanjkd/A-UI](https://github.com/Aryanjkd/A-UI), itself based on [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui). Released under GNU GPL v3; original notices kept.
+
+Maintained by [Aryanjkd](https://github.com/Aryanjkd). Original D-UI by [mDaltoon](https://t.me/mDaltoon).
+
+## Credits & License
+
 Fork of [mdaltoon10/D-UI](https://github.com/mdaltoon10/D-UI), itself based on [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui). Released under GNU GPL v3; original notices kept.
 
 Maintained by [Aryanjkd](https://github.com/Aryanjkd). Original D-UI by [mDaltoon](https://t.me/mDaltoon).
