@@ -18,11 +18,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/crypto"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/random"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/crypto"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/random"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 
 	"github.com/glebarez/sqlite"
 	"gorm.io/driver/postgres"

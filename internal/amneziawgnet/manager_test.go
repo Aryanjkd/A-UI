@@ -8,8 +8,8 @@ import (
 
 	"github.com/amnezia-vpn/amneziawg-go/v3/device"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/amneziawg"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/amneziawg"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 // TestManagerLifecycle exercises Ensure/Reconcile's reconfigure-in-place vs.

@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/eventbus"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/locale"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/eventbus"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/locale"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 // Subscriber handles event bus messages and sends email notifications.

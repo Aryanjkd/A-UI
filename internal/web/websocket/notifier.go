@@ -2,8 +2,8 @@
 package websocket
 
 import (
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/global"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/global"
 )
 
 // GetHub returns the global WebSocket hub instance.

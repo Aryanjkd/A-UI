@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 func payloadClientEmails(t *testing.T, settings string) []string {

@@ -11,10 +11,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/netproxy"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/netsafe"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/netproxy"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/netsafe"
 )
 
 // MasterClientCertProvider supplies the master client certificate this panel

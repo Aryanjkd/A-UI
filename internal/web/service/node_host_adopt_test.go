@@ -3,10 +3,10 @@ package service
 import (
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/runtime"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/runtime"
 )
 
 func TestSetRemoteTraffic_AdoptsNodeHostRows(t *testing.T) {

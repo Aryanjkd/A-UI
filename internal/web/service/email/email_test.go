@@ -13,8 +13,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 func TestBuildMessageIsRFC5322(t *testing.T) {

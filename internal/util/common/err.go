@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"runtime/debug"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // NewErrorf creates a new error with formatted message.

@@ -10,12 +10,12 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/crypto"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/panel"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/session"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/crypto"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/panel"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/session"
 	"gorm.io/gorm"
 )
 

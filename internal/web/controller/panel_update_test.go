@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
 
 	"github.com/gin-gonic/gin"
 )

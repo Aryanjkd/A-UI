@@ -3,9 +3,9 @@ package job
 import (
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/integration"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/integration"
 )
 
 type WarpIpJob struct {

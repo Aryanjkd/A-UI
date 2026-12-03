@@ -48,7 +48,7 @@ import './AppSidebar.css';
 const SIDEBAR_COLLAPSED_KEY = 'isSidebarCollapsed';
 const DONATE_URL = 'https://donate.mDaltoon.dev/';
 const DOCS_URL = 'https://docs.mDaltoon.dev/';
-const REPO_URL = 'https://github.com/mdaltoon10/D-UI';
+const REPO_URL = 'https://github.com/Aryanjkd/A-UI';
 const LOGOUT_KEY = '__logout__';
 
 type IconName = 'dashboard' | 'inbound' | 'team' | 'groups' | 'setting' | 'tool' | 'cluster' | 'hosts' | 'logout' | 'apidocs' | 'outbound' | 'routing' | 'security';

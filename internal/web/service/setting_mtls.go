@@ -3,8 +3,8 @@ package service
 import (
 	"crypto/x509"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/crypto"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/crypto"
 )
 
 const (

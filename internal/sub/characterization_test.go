@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 // Characterization snapshots (Phase 0 of the Hosts feature). These lock the

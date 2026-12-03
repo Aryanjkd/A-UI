@@ -5,7 +5,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 // Deleting a client that is attached to more than one inbound must still remove

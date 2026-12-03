@@ -4,8 +4,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/reflect_util"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/reflect_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
 )
 
 func allSettingJSONTags(t *testing.T) map[string]bool {

@@ -3,8 +3,8 @@ package service
 import (
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 // Deleting an inbound that a sub-balancer selects must strip its id from

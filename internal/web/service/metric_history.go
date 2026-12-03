@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // MetricSample is one point of any time-series we keep in memory.

@@ -16,9 +16,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 // HTTP-mode probing works by spinning up ONE temporary xray instance per

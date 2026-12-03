@@ -8,10 +8,10 @@ import (
 
 	"github.com/goccy/go-json"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/link"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/link"
 )
 
 // externalLinkEntry is one client × external-link row resolved for a request.

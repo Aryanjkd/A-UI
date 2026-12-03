@@ -3,9 +3,9 @@ package controller
 import (
 	"strconv"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/middleware"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/middleware"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 
 	"github.com/gin-gonic/gin"
 )

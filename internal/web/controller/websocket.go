@@ -6,9 +6,9 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/panel"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/session"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/panel"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/session"
 
 	"github.com/gin-gonic/gin"
 	ws "github.com/gorilla/websocket"

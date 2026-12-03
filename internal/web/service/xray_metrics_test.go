@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/eventbus"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/eventbus"
 )
 
 // probe is one observatory sample: whether the outbound is alive and the

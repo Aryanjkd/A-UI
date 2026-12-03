@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	wgutil "github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	wgutil "github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 const defaultWireguardBase = "10.0.0.0/24"

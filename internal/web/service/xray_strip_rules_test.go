@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
 )
 
 // rulesOf unmarshals a router config and returns its rules for assertions.

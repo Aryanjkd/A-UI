@@ -10,10 +10,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 // WarpService provides business logic for Cloudflare WARP integration.

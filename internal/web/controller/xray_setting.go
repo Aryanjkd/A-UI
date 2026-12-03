@@ -7,11 +7,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/integration"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/outbound"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/integration"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/outbound"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 
 	"github.com/gin-gonic/gin"
 )

@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // The protocol gate must let hysteria through: XrayAPI supports it, and the

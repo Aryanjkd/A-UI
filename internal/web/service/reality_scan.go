@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/netsafe"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/netsafe"
 )
 
 const (

@@ -15,10 +15,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/common"
-	wgutil "github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/common"
+	wgutil "github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 
 	"github.com/xtls/xray-core/app/proxyman/command"
 	routerService "github.com/xtls/xray-core/app/router/command"

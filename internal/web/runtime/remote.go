@@ -17,11 +17,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/netsafe"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wirecodec"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/netsafe"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wirecodec"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 const remoteHTTPTimeout = 10 * time.Second

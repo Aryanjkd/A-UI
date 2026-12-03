@@ -7,7 +7,7 @@ import (
 
 	"github.com/go-playground/validator/v10"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 func TestNormalizeKeepsMtls(t *testing.T) {

@@ -16,7 +16,7 @@ import (
 	"github.com/gin-gonic/gin"
 	yaml "github.com/goccy/go-yaml"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
 )
 
 func mergeRemoteClashRulesYAML(base map[string]any, raw string) error {

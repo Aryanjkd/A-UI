@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
 )
 
 func TestValidateRemoteRoutingURLSettings(t *testing.T) {

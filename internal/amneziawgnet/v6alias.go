@@ -20,8 +20,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/amneziawg"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/amneziawg"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // v6Alias is one host-owned IPv6 address alias this package manages, always

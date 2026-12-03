@@ -9,7 +9,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
 )
 
 type sampleBody struct {

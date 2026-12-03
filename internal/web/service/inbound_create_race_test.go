@@ -5,8 +5,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 // A wildcard listener and a specific one on the same port overlap, but they are

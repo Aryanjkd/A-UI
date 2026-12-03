@@ -3,8 +3,8 @@ package sub
 import (
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 type LinkProvider struct {

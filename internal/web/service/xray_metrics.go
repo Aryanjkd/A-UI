@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/eventbus"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/eventbus"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 type xrayMetricsState struct {

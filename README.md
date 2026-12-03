@@ -2,20 +2,20 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdaltoon10/D-UI/main/media/d-ui-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mdaltoon10/D-UI/main/media/d-ui-light.png">
-    <img alt="D-UI Preview" src="https://raw.githubusercontent.com/mdaltoon10/D-UI/main/media/d-ui-dark.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryanjkd/A-UI/main/media/d-ui-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aryanjkd/A-UI/main/media/d-ui-light.png">
+    <img alt="D-UI Preview" src="https://raw.githubusercontent.com/Aryanjkd/A-UI/main/media/d-ui-dark.png" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdaltoon10/D-UI/releases"><img src="https://img.shields.io/github/v/release/mdaltoon10/D-UI" alt="Release"></a>
-  <a href="https://github.com/mdaltoon10/D-UI/actions"><img src="https://img.shields.io/github/actions/workflow/status/mdaltoon10/D-UI/release.yml.svg" alt="Build"></a>
-  <a href="#"><img src="https://img.shields.io/github/go-mod/go-version/mdaltoon10/D-UI.svg" alt="GO Version"></a>
-  <a href="https://github.com/mdaltoon10/D-UI/releases/latest"><img src="https://img.shields.io/github/downloads/mdaltoon10/D-UI/total.svg" alt="Downloads"></a>
+  <a href="https://github.com/Aryanjkd/A-UI/releases"><img src="https://img.shields.io/github/v/release/Aryanjkd/A-UI" alt="Release"></a>
+  <a href="https://github.com/Aryanjkd/A-UI/actions"><img src="https://img.shields.io/github/actions/workflow/status/Aryanjkd/A-UI/release.yml.svg" alt="Build"></a>
+  <a href="#"><img src="https://img.shields.io/github/go-mod/go-version/Aryanjkd/A-UI.svg" alt="GO Version"></a>
+  <a href="https://github.com/Aryanjkd/A-UI/releases/latest"><img src="https://img.shields.io/github/downloads/Aryanjkd/A-UI/total.svg" alt="Downloads"></a>
   <a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://img.shields.io/badge/license-GPL%20V3-blue.svg?longCache=true" alt="License"></a>
-  <a href="https://pkg.go.dev/github.com/mdaltoon10/D-UI/v3"><img src="https://pkg.go.dev/badge/github.com/mdaltoon10/D-UI/v3.svg" alt="Go Reference"></a>
-  <a href="https://goreportcard.com/report/github.com/mdaltoon10/D-UI/v3"><img src="https://goreportcard.com/badge/github.com/mdaltoon10/D-UI/v3" alt="Go Report Card"></a>
+  <a href="https://pkg.go.dev/github.com/Aryanjkd/A-UI/v3"><img src="https://pkg.go.dev/badge/github.com/Aryanjkd/A-UI/v3.svg" alt="Go Reference"></a>
+  <a href="https://goreportcard.com/report/github.com/Aryanjkd/A-UI/v3"><img src="https://goreportcard.com/badge/github.com/Aryanjkd/A-UI/v3" alt="Go Report Card"></a>
 </p>
 
 **D-UI** is an advanced, open-source web control panel for managing [Xray-core](https://github.com/XTLS/Xray-core) servers. It provides a clean, multi-language interface for deploying, configuring, and monitoring a wide range of proxy and VPN protocols — from a single VPS to multi-node deployments.
@@ -45,24 +45,24 @@ Built as an enhanced fork of the original D-UI project, D-UI adds broader protoc
 ## Quick Start
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/mdaltoon10/D-UI/main/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/Aryanjkd/A-UI/main/install.sh)
 ```
 
 To install a specific version, append its tag (e.g. `v3.0.2`):
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/mdaltoon10/D-UI/main/install.sh) v3.0.2
+bash <(curl -Ls https://raw.githubusercontent.com/Aryanjkd/A-UI/main/install.sh) v3.0.2
 ```
 
 To install the rolling **dev** build (latest per-commit pre-release from `main`, not a stable release), pass `dev-latest`:
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/mdaltoon10/D-UI/main/install.sh) dev-latest
+bash <(curl -Ls https://raw.githubusercontent.com/Aryanjkd/A-UI/main/install.sh) dev-latest
 ```
 
 During installation a random username, password, and access path are generated. After installation, run `d-ui` to open the management menu, where you can start/stop the service, view or reset your login credentials, manage SSL certificates, and more.
 
-For full documentation, please visit the [project Wiki](https://github.com/mdaltoon10/D-UI/wiki).
+For full documentation, please visit the [project Wiki](https://github.com/Aryanjkd/A-UI/wiki).
 
 ### Unattended install
 
@@ -115,7 +115,7 @@ docker compose --profile postgres up -d
 The image bundles Fail2ban (enabled by default) to enforce per-client **IP limits**. Fail2ban bans offenders with `iptables`, which requires the `NET_ADMIN` capability. `docker-compose.yml` already grants it via `cap_add`; if you start the container with `docker run` instead, add the capabilities yourself, otherwise bans are logged but never applied:
 
 ```bash
-docker run -d --cap-add=NET_ADMIN --cap-add=NET_RAW ... ghcr.io/mdaltoon10/D-UI
+docker run -d --cap-add=NET_ADMIN --cap-add=NET_RAW ... ghcr.io/aryanjkd/a-ui
 ```
 
 ## Environment Variables
@@ -161,4 +161,9 @@ TEZtgumuwyRn8brLSbks5HQSsnJKnZc6cr
 
 ---
 
-**Maintained by [mDaltoon](https://t.me/mDaltoon)**
+
+## Credits & License
+
+Fork of [mdaltoon10/D-UI](https://github.com/mdaltoon10/D-UI), itself based on [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui). Released under GNU GPL v3; original notices kept.
+
+Maintained by [Aryanjkd](https://github.com/Aryanjkd). Original D-UI by [mDaltoon](https://t.me/mDaltoon).

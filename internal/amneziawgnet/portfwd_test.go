@@ -14,8 +14,8 @@ import (
 	"github.com/amnezia-vpn/amneziawg-go/v3/tun/netstack"
 	"gvisor.dev/gvisor/pkg/tcpip/stack"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/amneziawg"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/amneziawg"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 func peerWithPortsAndIPs(email, forwardedPorts string, ips ...string) amneziawg.Peer {

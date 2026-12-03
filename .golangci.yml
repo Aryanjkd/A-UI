@@ -46,7 +46,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/mdaltoon10/D-UI
+        - github.com/Aryanjkd/A-UI
   exclusions:
     paths:
       - frontend

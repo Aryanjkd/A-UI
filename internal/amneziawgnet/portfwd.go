@@ -36,8 +36,8 @@ import (
 	"gvisor.dev/gvisor/pkg/tcpip/network/ipv6"
 	"gvisor.dev/gvisor/pkg/tcpip/stack"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/amneziawg"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/amneziawg"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // portForwardProto distinguishes the two sockets a single forwarded port

@@ -6,12 +6,12 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/locale"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/session"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/locale"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/session"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 
 	"github.com/gin-gonic/gin"
 )

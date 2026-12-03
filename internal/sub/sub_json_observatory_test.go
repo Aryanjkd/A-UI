@@ -3,7 +3,7 @@ package sub
 import (
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 // Bad observatory settings (malformed JSON, non-URL destination, bad duration)

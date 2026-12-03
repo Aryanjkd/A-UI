@@ -1,8 +1,8 @@
 package sub
 
 import (
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray/dnsconf"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray/dnsconf"
 )
 
 // The subJsonDns setting holds either a full xray dns block or a bare array of

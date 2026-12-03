@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/amneziawg"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/amneziawg"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 // ClientDiagnostic is one configured peer's live state, cross-referenced

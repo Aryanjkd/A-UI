@@ -3,8 +3,8 @@ package service
 import (
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	wgutil "github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	wgutil "github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 func TestAllocateWireguardAddress(t *testing.T) {

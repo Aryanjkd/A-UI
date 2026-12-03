@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 // stubProcess implements batchProcess without an xray binary. When serveSocks

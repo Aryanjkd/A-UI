@@ -1,9 +1,9 @@
 package job
 
 import (
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/websocket"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/websocket"
 )
 
 // OutboundSubscriptionJob periodically re-fetches enabled outbound subscriptions,

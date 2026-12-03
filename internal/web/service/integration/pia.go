@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/crypto/nodetoken"
-	piaprotocol "github.com/mdaltoon10/D-UI/v3/internal/pia"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/crypto/nodetoken"
+	piaprotocol "github.com/Aryanjkd/A-UI/v3/internal/pia"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 var piaTokenAAD = []byte("settings/pia_token")

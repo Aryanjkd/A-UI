@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 // ClientSlim is the row-shape used by the clients page. It drops fields the

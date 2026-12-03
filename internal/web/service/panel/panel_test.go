@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/config"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/config"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 func TestIsNewerVersion(t *testing.T) {

@@ -3,7 +3,7 @@ package runtime
 import (
 	"context"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
 )
 
 type Runtime interface {

@@ -6,12 +6,12 @@ import (
 	"github.com/xlzd/gotp"
 	"gorm.io/gorm"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/crypto"
-	ldaputil "github.com/mdaltoon10/D-UI/v3/internal/util/ldap"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/crypto"
+	ldaputil "github.com/Aryanjkd/A-UI/v3/internal/util/ldap"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 // UserService provides business logic for user management and authentication.

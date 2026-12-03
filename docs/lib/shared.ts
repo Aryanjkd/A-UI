@@ -8,14 +8,14 @@ export const docsContentRoute = '/llms.mdx/docs';
 // The D-UI product repository — used for the navbar GitHub link,
 // build-time star/release stats, and install commands.
 export const productRepo = {
-  user: 'mdaltoon10',
+  user: 'Aryanjkd',
   repo: 'D-UI',
   branch: 'main',
 };
 
 // Where these docs live in the D-UI monorepo — used for "Edit on GitHub" links.
 export const gitConfig = {
-  user: 'mdaltoon10',
+  user: 'Aryanjkd',
   repo: 'D-UI',
   branch: 'main',
   docsDir: 'docs/content/docs',

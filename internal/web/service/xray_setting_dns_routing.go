@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/netsafe"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/netsafe"
 )
 
 // dnsAllowRuleTag marks the routing rules this file manages. Both

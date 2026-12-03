@@ -1,8 +1,8 @@
 package job
 
 import (
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/tgbot"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/tgbot"
 )
 
 // LoginStatus represents the status of a login attempt.

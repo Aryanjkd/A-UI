@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
 )
 
 // ---------------------------------------------------------------------------

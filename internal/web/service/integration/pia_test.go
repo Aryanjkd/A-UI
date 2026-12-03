@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/crypto/nodetoken"
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	piaprotocol "github.com/mdaltoon10/D-UI/v3/internal/pia"
+	"github.com/Aryanjkd/A-UI/v3/internal/crypto/nodetoken"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	piaprotocol "github.com/Aryanjkd/A-UI/v3/internal/pia"
 )
 
 type fakePiaAuth struct{ token string }

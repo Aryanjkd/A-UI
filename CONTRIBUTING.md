@@ -50,7 +50,7 @@ Cross-building the Linux SQLite target from Windows (or vice versa) requires a s
 ## First-time setup
 
 ```bash
-git clone https://github.com/mdaltoon10/D-UI.git
+git clone https://github.com/Aryanjkd/A-UI.git
 cd d-ui
 
 cp .env.example .env
@@ -312,6 +312,6 @@ must match the override, for example `DUI_PORT: "8080"` with `ports: ["8080:8080
 
 ## Issues
 
-- Bug reports and feature requests: [GitHub Issues](https://github.com/mdaltoon10/D-UI/issues)
+- Bug reports and feature requests: [GitHub Issues](https://github.com/Aryanjkd/A-UI/issues)
 
 Before filing a bug, include the OS, Go version, panel version (`/panel/api/server/status` or the dashboard footer), and the relevant excerpt from `d-ui/dui.log`.

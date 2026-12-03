@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
 )
 
 // EmailService sends email notifications via SMTP.

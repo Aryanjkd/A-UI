@@ -4,9 +4,9 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database"
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	wgutil "github.com/mdaltoon10/D-UI/v3/internal/util/wireguard"
+	"github.com/Aryanjkd/A-UI/v3/internal/database"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	wgutil "github.com/Aryanjkd/A-UI/v3/internal/util/wireguard"
 )
 
 func TestGenWireguardLinkFields(t *testing.T) {

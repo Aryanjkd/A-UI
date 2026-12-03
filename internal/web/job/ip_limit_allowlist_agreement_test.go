@@ -3,7 +3,7 @@ package job
 import (
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
 )
 
 // Save-time validation and scan-time parsing must accept exactly the same set:

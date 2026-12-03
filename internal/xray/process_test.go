@@ -14,7 +14,7 @@ import (
 
 	"github.com/op/go-logging"
 
-	duilogger "github.com/mdaltoon10/D-UI/v3/internal/logger"
+	duilogger "github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 func TestWriteFileAtomicModeAndRenameFailure(t *testing.T) {

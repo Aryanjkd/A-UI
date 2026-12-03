@@ -5,10 +5,10 @@ import (
 	"os"
 	"testing"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	duilogger "github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	duilogger "github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 
 	"github.com/op/go-logging"
 )

@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/util/json_util"
-	"github.com/mdaltoon10/D-UI/v3/internal/xray"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/json_util"
+	"github.com/Aryanjkd/A-UI/v3/internal/xray"
 )
 
 // Protocol represents the protocol type for Xray inbounds.

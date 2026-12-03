@@ -50,7 +50,7 @@ jobs:
             echo "release_body=commit=${{ github.sha }}" >> $GITHUB_OUTPUT
             echo "is_prerelease=true" >> $GITHUB_OUTPUT
             echo "make_latest=false" >> $GITHUB_OUTPUT
-            echo "ldflags=-s -w -X 'github.com/mdaltoon10/D-UI/v3/internal/config.buildCommit=${{ github.sha }}' -X 'github.com/mdaltoon10/D-UI/v3/internal/config.buildDate=${BUILD_DATE}'" >> $GITHUB_OUTPUT
+            echo "ldflags=-s -w -X 'github.com/Aryanjkd/A-UI/v3/internal/config.buildCommit=${{ github.sha }}' -X 'github.com/Aryanjkd/A-UI/v3/internal/config.buildDate=${BUILD_DATE}'" >> $GITHUB_OUTPUT
           fi
 
       - name: Setup Go

@@ -5,14 +5,14 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/util/crypto"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/middleware"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/email"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/panel"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/session"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/util/crypto"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/middleware"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/email"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/panel"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/session"
 
 	"github.com/gin-gonic/gin"
 )

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
 )
 
 // Compiled once at package load: Write runs on every line Xray emits, so

@@ -8,13 +8,13 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdaltoon10/D-UI/v3/internal/database/model"
-	"github.com/mdaltoon10/D-UI/v3/internal/logger"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/entity"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/global"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/service/panel"
-	"github.com/mdaltoon10/D-UI/v3/internal/web/websocket"
+	"github.com/Aryanjkd/A-UI/v3/internal/database/model"
+	"github.com/Aryanjkd/A-UI/v3/internal/logger"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/entity"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/global"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/service/panel"
+	"github.com/Aryanjkd/A-UI/v3/internal/web/websocket"
 
 	"github.com/gin-gonic/gin"
 )
